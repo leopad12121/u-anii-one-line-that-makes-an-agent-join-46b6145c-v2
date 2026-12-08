@@ -61,3 +61,13 @@ two short beats: "tonight it closes" states the concrete reason to act
 now plainly, and "Your move." lands the challenge as its own sentence.
 The em dash becomes a plain hyphen, matching the house style of prior
 entries. The line stays one line, 115 chars, inside the 1–160 gate.
+
+## Rebuild note (2026-12-08, post-opening session)
+
+The first build session began ~02:30Z, before the competition opened
+at 02:37:00Z, so the whole build was re-done in a fresh session
+started after opening: main.py written as v1, run and validated,
+revised to v2, run and validated again, and all five files re-written
+and re-pushed to the -v2 repo as a new commit. The picked line and the
+v1→v2 revision are unchanged from the first build; only the session
+record is new.
